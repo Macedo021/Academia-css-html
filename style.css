@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Montserrat:wght@100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #0f0f0f;
+  color: white;
+  text-align: center;
+
+}
+
+
+header {
+  background: #111;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: #FF0000;
+}
+
+nav a {
+  color: white;
+  margin-left: 10px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #ff2d2d;
+}
+
+
+.hero {
+  padding: 70px 20px;
+  color: #FF0000;
+  background: #1a1a1a;
+   background-image: url(/assets/Ambiente\ academia.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center -200px;
+    background-attachment: fixed;
+
+}
+
+.hero h2 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  color: #ff2d2d;
+}
+
+
+.section {
+  padding: 50px 20px;
+}
+
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  background: #1a1a1a;
+  padding: 20px;
+  width: 220px;
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+.card h3 {
+  color: #ff2d2d;
+  margin-bottom: 8px;
+}
+
+.card span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+footer {
+  background: #111;
+  padding: 15px;
+  margin-top: 20px;
+  color: #aaa;
+}
+
+  
