@@ -1,70 +1,198 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Titan Fitness</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titan Fitness</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <header class="cabecario">
-    <h1>Titan Fitness</h1>
+<header>
+    <div class="logo">
+        <h1>Titan Fitness</h1>
+    </div>
+
     <nav>
-    <a href="login.html">Login</a>
-      <a href="#sobre">Sobre</a>
-      <a href="#planos">Planos</a>
-      <a href="#contato">Contato</a>
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#modalidades">Modalidades</a>
+        <a href="#planos">Planos</a>
+        <a href="#contato">Contato</a>
+        <a href="login.html">Login</a>
     </nav>
-  </header>
+</header>
 
-  <section class="hero">
-    <h2>Treine com foco e disciplina</h2>
-    <p>Uma academia simples para sua evolução diária.</p>
-  </section>
+<section class="hero" id="inicio">
+    <div class="hero-texto">
+        <h2>Seu corpo.<br>Sua evolução.</h2>
 
-  <section id="sobre" class="section">
-    <h2>Sobre nós</h2>
+        <p>
+            Na Titan Fitness você encontra equipamentos modernos,
+            professores qualificados e um ambiente preparado para
+            transformar seus resultados.
+        </p>
+
+        <a href="#planos" class="btn">Conheça nossos planos</a>
+    </div>
+</section>
+
+<section class="section" id="sobre">
+
+    <h2>Sobre a Titan Fitness</h2>
+
     <p>
-      A Titan Fitness é uma academia pensada para quem quer treinar com
-      qualidade, sem complicação, com um ambiente motivador.
+        A Titan Fitness nasceu com o objetivo de oferecer uma academia moderna,
+        confortável e acessível para todos. Trabalhamos com equipamentos de
+        última geração e profissionais especializados para ajudar você a atingir
+        seus objetivos, seja emagrecimento, hipertrofia, condicionamento físico
+        ou qualidade de vida.
     </p>
-  </section>
 
-  <section id="planos" class="section">
+</section>
+
+<section class="section">
+
+    <h2>Por que treinar conosco?</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🏋 Equipamentos Modernos</h3>
+            <p>Máquinas de última geração para todos os tipos de treino.</p>
+        </div>
+
+        <div class="card">
+            <h3>👨‍🏫 Professores</h3>
+            <p>Equipe preparada para orientar seus treinos com segurança.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚿 Ambiente Completo</h3>
+            <p>Vestiários, armários, estacionamento e Wi-Fi gratuito.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="modalidades">
+
+    <h2>Modalidades</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Musculação</h3>
+            <p>Treinos completos para força e hipertrofia.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cross Training</h3>
+            <p>Treinos intensos para melhorar resistência.</p>
+        </div>
+
+        <div class="card">
+            <h3>Funcional</h3>
+            <p>Melhore mobilidade, equilíbrio e condicionamento.</p>
+        </div>
+
+        <div class="card">
+            <h3>Spinning</h3>
+            <p>Aulas dinâmicas para alta queima calórica.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="planos">
+
     <h2>Planos</h2>
 
     <div class="cards">
-      <div class="card">
-        <h3>Básico</h3>
-        <p>Musculação</p>
-        <span>R$ 79/mês</span>
-      </div>
 
-      <div class="card">
-        <h3>Intermediário</h3>
-        <p>Musculação + aulas</p>
-        <span>R$ 99/mês</span>
-      </div>
+        <div class="card">
+            <h3>Básico</h3>
+            <p>✔ Musculação</p>
+            <p>✔ Avaliação Física</p>
+            <span>R$ 79/mês</span>
+        </div>
 
-      <div class="card">
-        <h3>Completo</h3>
-        <p>Todos os benefícios</p>
-        <span>R$ 129/mês</span>
-      </div>
+        <div class="card destaque">
+            <h3>Intermediário</h3>
+            <p>✔ Musculação</p>
+            <p>✔ Aulas Coletivas</p>
+            <p>✔ Avaliação Física</p>
+            <span>R$ 99/mês</span>
+        </div>
+
+        <div class="card">
+            <h3>Premium</h3>
+            <p>✔ Todos os benefícios</p>
+            <p>✔ Personal 1x por semana</p>
+            <p>✔ Área VIP</p>
+            <span>R$ 149/mês</span>
+        </div>
+
     </div>
-  </section>
 
-  <section id="contato" class="section">
-    <h2>Contato</h2>
-    <p>Email: contato@titanfitness.com</p>
-    <p>Telefone: (21) 99999-9999</p>
-  </section>
+</section>
 
-  <footer>
-    <p>© 2026 Titan Fitness</p>
-  </footer>
+<section class="section">
+
+    <h2>Horário de Funcionamento</h2>
+
+    <p>Segunda a Sexta: 05:00 às 23:00</p>
+    <p>Sábado: 07:00 às 18:00</p>
+    <p>Domingo: 08:00 às 14:00</p>
+
+</section>
+
+<section class="section">
+
+    <h2>Depoimentos</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <p>"Perdi 18 kg treinando na Titan Fitness."</p>
+            <strong>Lucas Andrade</strong>
+        </div>
+
+        <div class="card">
+            <p>"Academia organizada e professores excelentes."</p>
+            <strong>Fernanda Silva</strong>
+        </div>
+
+        <div class="card">
+            <p>"O melhor ambiente para quem quer evoluir."</p>
+            <strong>João Pedro</strong>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="contato">
+
+    <h2>Entre em Contato</h2>
+
+    <p>📍 Rua Exemplo, 123 - Rio de Janeiro</p>
+    <p>📞 (21) 99999-9999</p>
+    <p>✉ contato@titanfitness.com</p>
+
+</section>
+
+<footer>
+
+    <h3>Titan Fitness</h3>
+
+    <p>Transformando vidas através do esporte.</p>
+
+    <p>©Titan Fitness 2026.</p>
+
+</footer>
 
 </body>
 </html>
